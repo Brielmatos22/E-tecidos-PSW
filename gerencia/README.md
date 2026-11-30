@@ -12,6 +12,10 @@ O produto é um protótipo: a loja é fictícia, os dados são fictícios, e pag
 | [Termo de Abertura](termo-de-abertura.md) | Autoriza o projeto. Objetivos, marcos, premissas e governança. |
 | [Plano do Projeto](plano-de-projeto.md) | Escopo, EAP, cronograma, recursos, custos, riscos e engajamento. |
 | [Dicionário da EAP](dicionario-eap.md) | Aceite observável de cada pacote e quem presta contas dele. |
+| [Status Report 1](status-report-1.md) | Semana 9 (corte em 06/10). Escopo do M1 pacote a pacote, questões Q-01 a Q-03 e a mudança do chat (MUD-01). Entregue pelo Teams; adicionado ao repositório no encerramento. |
+| [Status Report 2](status-report-2.md) | Semana 10 (02/11). Escopo desde o SR1, questões, mudança do chat (MUD-01) e decisões pedidas. Entregue pelo Teams; adicionado ao repositório no encerramento. |
+| [Status Report 3](status-report-3.md) | Semana 11 (16/11). Situação do M2, horas informadas, engajamento, comunicações, riscos e decisões pedidas. Entregue pelo Teams em 16/11; adicionado ao repositório no encerramento. |
+| [Relatório de Encerramento](relatorio-de-encerramento.md) | Semana 12. Aceite do M2 por pacote, valor agregado final, defeitos, riscos, lições aprendidas e pendências. O roteiro de aceite e o resultado estão em [evidencias/](evidencias/). |
 
 ## Estrutura de gestão
 
