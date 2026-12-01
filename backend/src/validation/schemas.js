@@ -163,6 +163,21 @@ function collectionSchemas(fields) {
   };
 }
 
+const purchaseSchema = z.object({
+  itens: z.array(z.object({
+    id: requiredText("produto"),
+    quantidade: z.number({ invalid_type_error: "A quantidade deve ser um número." })
+      .finite()
+      .positive("A quantidade deve ser maior que zero.")
+      .max(1000, "Quantidade acima do permitido."),
+  }))
+    .min(1, "O carrinho está vazio.")
+    .max(50, "O pedido tem itens demais."),
+  pagamento: z.enum(["Pix", "Boleto", "Crédito 1x"], {
+    errorMap: () => ({ message: "Forma de pagamento inválida." }),
+  }),
+});
+
 const collectionSchemasByName = {
   produtos: collectionSchemas(productFields),
   vendas: collectionSchemas(saleFields),
@@ -189,6 +204,7 @@ const seedSchemas = {
 module.exports = {
   loginSchema,
   registrationSchema,
+  purchaseSchema,
   collectionSchemasByName,
   seedSchemas,
 };

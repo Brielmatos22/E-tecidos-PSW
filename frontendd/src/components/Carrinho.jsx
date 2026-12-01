@@ -9,6 +9,9 @@ export default function Carrinho({ itens = [], onAdicionar, onAtualizarQuantidad
   const [produtos, setProdutos] = useState(() => cacheInicial ?? []);
   const [carregando, setCarregando] = useState(() => cacheInicial === null);
   const [erro, setErro] = useState("");
+  const [pagamento, setPagamento] = useState("Pix");
+  const [finalizando, setFinalizando] = useState(false);
+  const [compraConcluida, setCompraConcluida] = useState(false);
 
   useEffect(() => {
     let ativo = true;
@@ -32,11 +35,48 @@ export default function Carrinho({ itens = [], onAdicionar, onAtualizarQuantidad
   const itensComProdutos = prepararItensCarrinho(itens, produtos);
   const { subtotal, frete, total } = calcularResumoCarrinho(itensComProdutos);
 
+  const itensDisponiveis = itensComProdutos.filter((item) => item.produto);
+
+  async function finalizarCompra() {
+    setErro("");
+    setFinalizando(true);
+
+    try {
+      await api.create("compras", {
+        itens: itensDisponiveis.map(({ id, quantidade }) => ({ id, quantidade })),
+        pagamento,
+      });
+      onLimpar();
+      setCompraConcluida(true);
+    } catch (error) {
+      setErro(error.message);
+    } finally {
+      setFinalizando(false);
+    }
+  }
+
   if (carregando) {
     return (
       <main className="conteudo-carrinho" aria-live="polite">
         Carregando carrinho...
       </main>
+    );
+  }
+
+  if (compraConcluida) {
+    return (
+      <div className="pagina-carrinho">
+        <main className="conteudo-carrinho">
+          <section className="cartao-carrinho vazio-carrinho" aria-labelledby="titulo-compra-concluida">
+            <p className="etiqueta">Pedido realizado</p>
+            <h1 id="titulo-compra-concluida" role="status">Compra finalizada com sucesso!</h1>
+            <p>Seu pedido foi registrado e está aguardando confirmação do pagamento.</p>
+            <Link className="botao-carrinho botao-principal" to="/">
+              Voltar para a loja
+            </Link>
+          </section>
+        </main>
+      </div>
     );
   }
 
@@ -155,8 +195,21 @@ export default function Carrinho({ itens = [], onAdicionar, onAtualizarQuantidad
                 <dd>{brl(total)}</dd>
               </div>
             </dl>
-            <button className="botao-carrinho botao-principal" type="button">
-              Finalizar compra
+            <label className="campo-pagamento">
+              Forma de pagamento
+              <select value={pagamento} onChange={(evento) => setPagamento(evento.target.value)} disabled={finalizando}>
+                <option value="Pix">Pix</option>
+                <option value="Boleto">Boleto</option>
+                <option value="Crédito 1x">Cartão de crédito (1x)</option>
+              </select>
+            </label>
+            <button
+              className="botao-carrinho botao-principal"
+              type="button"
+              onClick={finalizarCompra}
+              disabled={finalizando || itensDisponiveis.length === 0}
+            >
+              {finalizando ? "Finalizando..." : "Finalizar compra"}
             </button>
           </aside>
         </section>

@@ -158,6 +158,25 @@ Exemplo de criação:
 }
 ```
 
+### Compras
+
+Rota usada pelo cliente `fisica` para finalizar o carrinho. Exige autenticação; administradores e fornecedores recebem `403`. Cada item do carrinho gera uma venda com status `Pendente`. Preço, fornecedor e cliente são definidos pelo servidor a partir do banco e do token: valores enviados no corpo para esses campos são ignorados.
+
+| Método | Rota | Descrição |
+| --- | --- | --- |
+| `POST` | `/compras` | Cria uma venda por item e retorna `201` com `{ vendas, subtotal }` |
+
+Corpo:
+
+```json
+{
+  "itens": [{ "id": "linho", "quantidade": 2 }],
+  "pagamento": "Pix"
+}
+```
+
+`pagamento` aceita `Pix`, `Boleto` ou `Crédito 1x`. Carrinho vazio, quantidade inválida, pagamento inválido ou produto inexistente retornam `400`.
+
 ### Vendas
 
 Todas as rotas exigem autenticação e `vendas:read`. A escrita exige também `vendas:write` — disponível para administradores. O perfil `juridica` só pode ler as vendas da própria conta.

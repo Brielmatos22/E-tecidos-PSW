@@ -137,3 +137,6 @@
 @media (max-width: 600px) {
   .toast-carrinho { right: 16px; left: 16px; bottom: 16px; max-width: none; }
 }
+
+.campo-pagamento { display: grid; gap: 6px; margin-bottom: 16px; font-weight: 600; }
+.campo-pagamento select { padding: 10px 12px; border: 1px solid var(--border); border-radius: var(--radius-xs); background: var(--card); font-weight: 400; }

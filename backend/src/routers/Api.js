@@ -1,6 +1,7 @@
 const express = require("express");
 const authRouter = require("./auth");
 const produtosRouter = require("./produtosRouters");
+const comprasRouter = require("./compras");
 const { authenticate, requirePermission } = require("../middleware/auth");
 const validate = require("../middleware/validate");
 const { collectionSchemasByName } = require("../validation/schemas");
@@ -25,6 +26,7 @@ router.get("/health", (_req, res) => res.json({ status: "ok" }));
 router.get("/database", getDatabaseStatus);
 router.use("/auth", authRouter);
 router.use("/produtos", produtosRouter);
+router.use("/compras", comprasRouter);
 
 for (const [collection, permission] of Object.entries(resources)) {
   const route = express.Router();

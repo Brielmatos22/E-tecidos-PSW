@@ -71,9 +71,18 @@ function requirePermission(permission) {
   };
 }
 
+function requireRole(...roles) {
+  return (req, res, next) => {
+    if (!roles.includes(req.user?.tipo)) {
+      return res.status(403).json({ message: "Somente clientes pessoa física podem finalizar compras." });
+    }
+    return next();
+  };
+}
+
 function optionalAuthenticate(req, res, next) {
   if (!req.get("authorization")) return next();
   return authenticate(req, res, next);
 }
 
-module.exports = { authenticate, optionalAuthenticate, requirePermission };
+module.exports = { authenticate, optionalAuthenticate, requirePermission, requireRole };
