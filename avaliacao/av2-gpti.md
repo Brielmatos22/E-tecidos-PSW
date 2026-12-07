@@ -1,20 +1,21 @@
-# AV2 de GPTI — Status Reports 1 a 3
+# AV2 de GPTI
 
 Repositório: https://github.com/Brielmatos22/E-tecidos-PSW
 
-A nota abaixo é dos três relatórios. O termo de encerramento é a entrega de 07/12 e entra na soma depois. A nota é do grupo.
+A nota abaixo soma os três relatórios e o termo de encerramento. A nota é do grupo.
 
-| Aluno | Nota destes três relatórios |
+| Aluno | Nota |
 | --- | ---: |
-| Bernardo Monteiro Rodrigues Lima | 45/75 |
-| Jose Luka de Miranda Goncalves | 45/75 |
-| Thiago Athanasio Barreto da Rocha Petitinga | 45/75 |
+| Bernardo Monteiro Rodrigues Lima | 67/100 |
+| Jose Luka de Miranda Goncalves | 67/100 |
+| Thiago Athanasio Barreto da Rocha Petitinga | 67/100 |
 
 | Relatório | Arquivo | Nota |
 | --- | --- | ---: |
 | Status Report 1 | `gerencia/status-report-1.md` | 20/25 |
 | Status Report 2 | `gerencia/status-report-2.md` | 5/25 |
 | Status Report 3 | `gerencia/status-report-3.md` | 20/25 |
+| Termo de encerramento | `gerencia/relatorio-de-encerramento.md` | 22/25 |
 
 ## Status Report 1 — 20/25
 
@@ -34,6 +35,12 @@ Data de status 16/11/2026. O texto diz que nada foi executado: não havia MongoD
 
 Há caminho crítico, previsão e a conta do que não foi calculado: valor agregado, IDC e IDP, porque nenhum aceite de pacote consta. A posição planejada e a atual das partes está na tabela, com evidência. A comunicação tem mensagem, destinatário, envio e recebimento. Os riscos do plano estão com gatilho e resposta. São 5 pontos da atualização de escopo, prazo e custo, 5 de partes interessadas, 5 de comunicações e 5 de riscos.
 
-## Encerramento
+## Termo de encerramento — 22/25
 
-O link do Teams aponta `gerencia/relatorio-de-encerramento.md` na `main`. A nota desse documento não entra aqui.
+O arquivo está em `gerencia/relatorio-de-encerramento.md`, na `main`.
+
+São 5 pontos do termo de abertura, 4 das seis áreas, 3 do que ficou de fora, 5 de desempenho e arquivo e 5 de lições.
+
+A seção 3 marca cada objetivo como atingido, parcial ou não atingido, com a evidência. As seções 4, 5, 6 e 7 trazem escopo, prazo, custo e defeitos, com previsto e realizado. A seção 10 escreve cada lição com o fato e o que muda. A seção 12 lista o que é entregue e o arquivo. A seção 13 tem a linha do patrocinador, com o cabeçalho Registro e a célula em branco para a ciência e a decisão da seção 9.
+
+Dois pontos ficam nas áreas. Comunicações não têm a revisão de mensagem enviada e recebida, e a seção 8 deixa RT01, RT05 e RG04 ocorridos sem a resposta fechada. O ponto restante fica na MUD-01 e na compra: a seção 9 recomenda encerrar nesta versão e a seção 11 lista a compra como pendência, ainda à espera da decisão do patrocinador.
