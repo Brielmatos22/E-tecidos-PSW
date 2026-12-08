@@ -19,28 +19,48 @@ A nota abaixo soma os três relatórios e o termo de encerramento. A nota é do 
 
 ## Status Report 1 — 20/25
 
-Data de status 06/10/2026, commit `303b82e`. Período das semanas 1 a 8. Situação amarela. A tabela percorre os pacotes 1.4 com o critério do dicionário. Há requisitos, questões, a mudança do chat fora da EAP e decisões pedidas.
+São 3 pontos de data e período, 4 de situação geral, 4 de escopo do marco 1, 3 de requisitos, 3 de questões e mudanças e 3 de próximas ações.
 
-O próprio texto diz que a verificação por execução na máquina da gestão não foi concluída e que a conferência foi leitura do código. Pacote nessa condição está como pendente de execução. São 3 pontos de data e período, 4 de situação, 4 de escopo, 3 de requisitos, 3 de questões e mudanças e 3 de próximas ações.
+**O que custou pontos.** Escopo do marco 1 (4 pontos): a tabela da seção 2 segue o dicionário pacote a pacote, mas os oito pacotes de 1.4.1 a 1.4.8 estão como "Pendente de execução". A seção 1 admite que "a verificação por execução... ainda não foi concluída". A validação do M1 era rodar o frontend sobre o `json-server` e reproduzir cada critério observável. Isso daria passou ou falhou, e também mostraria defeitos de qualidade que a leitura do código não pega, como o link "Esqueci a senha" sem ação. Requisitos (1 ponto): a matriz da seção 4 marca REQ-01, REQ-02 e REQ-06 como "Atendido no código". Um requisito só fica atendido quando o teste confirma; antes disso, o certo era "pendente de verificação".
+
+**O que ficou bom.** Vocês acharam o chat descrito no README sem pacote na EAP e o registraram como mudança não solicitada (MUD-01), com dono e prazo. A matriz separa o que vale para o M1 do que só fecha no M2 ("Atendido no frontend; API só no M2").
+
+**Para melhorar.** A recomendação de aceite apareceu só na seção 6 e veio condicionada ("se a execução confirmar"). Abram o relatório com ela e com o fato que a sustenta. A Decisão 2 não tem data própria. Toda decisão pedida ao patrocinador precisa de prazo. Este relatório só entrou no repositório em 30/11: o lugar de cada relatório é o GitHub, na data da entrega.
 
 ## Status Report 2 — 5/25
 
-Data de status 02/11/2026. O texto diz que cronograma, valor agregado, previsão e recursos ficaram de fora porque o cronograma da AV1 e o apontamento de horas não foram fornecidos, e que nenhum número foi estimado. A situação de prazo e custo não recebe cor, com a justificativa de que não há número.
+São 3 pontos de escopo, 0 de prazo, 0 de custo, 0 de recursos e 2 de decisão.
 
-Entram 3 pontos do escopo refeito desde o Report 1, marcado como não demonstrado a partir do README, e 2 pontos das decisões pedidas. O efeito em horas dessas decisões está como não informado. Prazo, custo e recursos ficam em zero.
+**O que custou pontos.** Prazo (6 pontos), custo (9) e recursos (3): o texto diz que "cronograma, valor agregado, previsão e recursos ficaram de fora" porque o cronograma da AV1 e as horas não foram fornecidos. Só que o cronograma e o orçamento estão no plano de projeto de vocês (seções 5.4 e 6, versão de 05/10). A aula pediu duas coisas para esse caso. A primeira era assumir o desempenho até a AV1 como o planejado e dizer isso no texto. A segunda era insistir na coleta das horas a partir daí. Com isso dava para montar a tabela por atividade (ID, responsável, datas planejadas e reais, restante, semáforo, caminho crítico e data do M2), escolher uma regra de crédito e calcular VP, VA, CR, IDP, IDC e ENT com as fórmulas. Recursos pediam as horas por pessoa de PSW e GPTI e se o restante cabia até o M2. Escopo (1 ponto): a seção 2 só repete o que o README declara, tudo "Não demonstrado", sem comparar o planejado até 02/11 com o que foi feito no GitHub. Decisão (1 ponto): as opções da seção 4 têm efeito em horas "Não informado".
+
+**O que ficou bom.** O relatório não inventa números e diz claramente o que falta. A tabela de questões da seção 3 tem dono, prazo, impacto e situação de cada item.
+
+**Para melhorar.** Quando um dado falta, o relatório não para: assume uma premissa explícita, calcula e registra a premissa. Prazo vencido também precisa de prazo novo; na seção 5, as ações seguem com "13/10/2026 (original)" em 02/11.
 
 ## Status Report 3 — 20/25
 
-Data de status 16/11/2026. O texto diz que nada foi executado: não havia MongoDB no ambiente, e só 3 dos 6 testes do backend rodaram. As horas informadas em 16/11 são 258 h, por equipe, iguais entre as pessoas.
+São 5 pontos de escopo, prazo e custo, 5 de partes interessadas, 5 de comunicações e 5 de riscos.
 
-Há caminho crítico, previsão e a conta do que não foi calculado: valor agregado, IDC e IDP, porque nenhum aceite de pacote consta. A posição planejada e a atual das partes está na tabela, com evidência. A comunicação tem mensagem, destinatário, envio e recebimento. Os riscos do plano estão com gatilho e resposta. São 5 pontos da atualização de escopo, prazo e custo, 5 de partes interessadas, 5 de comunicações e 5 de riscos.
+**O que custou pontos.** Escopo, prazo e custo (2 pontos). Um ponto pela verificação: a seção 2 confere o backend só "por leitura", e o texto avisa que "nada foi executado". Outro ponto pela conta: a seção 3 deixa "valor agregado, IDC e IDP" como "Não calculados". Com uma regra de crédito para o projeto todo e as horas até a AV1 tomadas como planejadas, esses índices saíam com a conta. Partes interessadas (1 ponto): a seção 4 avalia PSW e GPTI como equipes. O engajamento é individual, inclusive o da gerência, e se prova com commit. Lorenzo, por exemplo, não tem commit no projeto. Comunicações (1 ponto): na tabela da seção 5, as colunas "Enviada" e "Recebida" dizem "Não consta nos materiais" ou "Sem ata nos materiais" em todas as linhas. Nenhuma comunicação foi provada. Riscos (1 ponto): a coluna de resposta da seção 6 repete o plano ("Estudo e pareamento na S9", "Revisão cruzada") e termina com "Evidência: não consta" em quase todos os riscos.
+
+**O que ficou bom.** A seção 2 confirma no código que o 1.5.6 (finalizar compra) não existe e explica a causa: só `vendas:write` cria venda, e o cliente PF não tem essa permissão. A seção 8 leva o problema ao patrocinador com opções.
+
+**Para melhorar.** Comunicação: a ata prova a reunião, e o e-mail ou a mensagem enviada prova o envio. Guardem esse registro com a data. O diagnóstico do fim da seção 5 está certo (sem envio, a falha é de comunicação; com envio, é de resposta), mas precisava fechar com o fato.
+
+Riscos: para cada risco, registrem a situação, a resposta executada e se ela funcionou. Registrem também a reserva consumida e a restante, a situação geral de risco e os riscos novos. O 1.5.6 ausente pedia um risco novo ou um pedido de mudança, como o próprio texto reconhece.
+
+As horas informadas (54 h para cada aluno de PSW e 32 h para cada um de GPTI) são exatamente a alocação do plano. Um número assim precisa vir de apontamento real, porque dado que não confere pesa contra o relatório.
 
 ## Termo de encerramento — 22/25
 
 O arquivo está em `gerencia/relatorio-de-encerramento.md`, na `main`.
 
+As duas portas passam. As lições aprendidas estão na seção 10. A seção 13 (Aceite) tem a tabela `| Papel | Nome | Registro | Data |`, com a linha `| Patrocinador | Prof. Diogo Mendonça | Ciência e decisão sobre a seção 9 |  |`. A seção 13 (Aceite) tem uma linha para o patrocinador registrar a decisão, e ela foi aceita como o campo de assinatura. Num próximo termo, a coluna deve se chamar Assinatura e dizer que é para o patrocinador assinar para encerrar o projeto.
+
 São 5 pontos do termo de abertura, 4 das seis áreas, 3 do que ficou de fora, 5 de desempenho e arquivo e 5 de lições.
 
-A seção 3 marca cada objetivo como atingido, parcial ou não atingido, com a evidência. As seções 4, 5, 6 e 7 trazem escopo, prazo, custo e defeitos, com previsto e realizado. A seção 10 escreve cada lição com o fato e o que muda. A seção 12 lista o que é entregue e o arquivo. A seção 13 tem a linha do patrocinador, com o cabeçalho Registro e a célula em branco para a ciência e a decisão da seção 9.
+**O que custou pontos.** Seis áreas (2 pontos): comunicações não têm revisão de mensagem enviada e recebida; o texto só diz que os relatórios "foram entregues pelo Teams". Na seção 8, RT01, RT05 e RG04 ocorreram e ficaram sem resposta fechada: RT01 tem "Não há registro da resposta planejada", RT05 tem "Nenhuma", e RG04 continua escalado ao patrocinador. Risco tem que estar encerrado no termo. O que ficou de fora (1 ponto): a MUD-01 terminou "Sem decisão do patrocinador", e a compra continua à espera da opção A ou B da seção 9. O que sai do escopo precisa de solicitação de mudança, ou de cancelamento registrado no próprio termo, com a condição e a causa.
 
-Dois pontos ficam nas áreas. Comunicações não têm a revisão de mensagem enviada e recebida, e a seção 8 deixa RT01, RT05 e RG04 ocorridos sem a resposta fechada. O ponto restante fica na MUD-01 e na compra: a seção 9 recomenda encerrar nesta versão e a seção 11 lista a compra como pendência, ainda à espera da decisão do patrocinador.
+**O que ficou bom.** Desta vez vocês executaram o aceite: 15 testes passaram, e o roteiro em `evidencias/` deu 18 verificações que passaram e 1 que falhou (a compra). Isso transformou a leitura do SR3 em fato. A seção 6 mostra a regra 0/100, o VA por atividade e os índices com a conta. As lições da seção 10 têm fato, causa e o que fazer da próxima vez, por exemplo apontar as horas por pessoa e por atividade desde a semana 1.
+
+**Para melhorar.** A seção 6 dá crédito aos G09–G11 "pela entrega dos três Status Reports", sem aceite, enquanto a regra 0/100 exige aceite. As 258 h de CR continuam idênticas ao plano, e a própria seção 5 mostra que os commits não batem com essa distribuição. Os documentos vivos precisam estar atualizados no GitHub ao longo do projeto, não só no encerramento. Na seção 3, a causa do objetivo não atingido (a D13 nunca começou e não tinha dono ativo) só aparece nas seções 5 e 10; ela fica melhor ao lado do objetivo.
